@@ -1,6 +1,6 @@
 Welcome!
 
-ℹ️ Information is available on the different talky module [here](https://github.com/mraniki/tt/wiki)
+ℹ️ Information is available [here](https://app.gitbook.com/o/pAqda2So5ezB5MhsRnis/s/vBeevJW9Deb8MxwINHFo/)
 
 🐛 If you find an issue you'd like to report, or otherwise have feedback, please [file a new Issue](https://github.com/mraniki/tt/issues/new).
 
